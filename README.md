@@ -215,4 +215,4 @@ dataset:
 
 MIT — see [LICENSE](LICENSE).
 
-Built by Erik Landaverde / Toro Verde.
+Built by Erik Landaverde / [Toro Verde](https://toroverde.dev).
